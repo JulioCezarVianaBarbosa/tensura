@@ -1,0 +1,12 @@
+RELATÓRIO DE RECUPERAÇÃO UNITY
+==================================================
+
+Estrutura identificada:
+- Unity IL2CPP
+- Projeto Android ARM64
+- Metadata presente
+- Assets empacotados
+
+Arquivos principais encontrados:
+
+assets/bin/Data/data.unity3d | 5518.29 KB
